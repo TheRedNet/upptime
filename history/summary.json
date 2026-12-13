@@ -5,22 +5,23 @@
     "icon": "https://icons.duckduckgo.com/ip3/kuma.therednet.de.ico",
     "slug": "uptime-kuma",
     "status": "down",
-    "uptime": "99.57%",
-    "uptimeDay": "59.87%",
-    "uptimeWeek": "94.27%",
-    "uptimeMonth": "97.48%",
-    "uptimeYear": "99.48%",
-    "time": 874,
-    "timeDay": 61,
-    "timeWeek": 720,
-    "timeMonth": 863,
-    "timeYear": 899,
+    "uptime": "99.38%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "81.14%",
+    "uptimeMonth": "94.46%",
+    "uptimeYear": "99.22%",
+    "time": 873,
+    "timeDay": 56,
+    "timeWeek": 614,
+    "timeMonth": 836,
+    "timeYear": 898,
     "dailyMinutesDown": {
       "2026-02-17": 60,
       "2026-07-17": 659,
       "2026-07-16": 928,
       "2026-11-27": 528,
-      "2026-12-12": 578
+      "2026-12-13": 708,
+      "2026-12-12": 1192
     }
   }
 ]
